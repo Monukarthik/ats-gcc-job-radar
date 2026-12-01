@@ -1,0 +1,2 @@
+# Zero third-party runtime dependencies required.
+# Runs purely on Python 3.10+ standard library (urllib, json, re, ssl, argparse, dataclasses, unittest).

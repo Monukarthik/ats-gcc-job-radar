@@ -1,0 +1,138 @@
+{
+  "target_keywords": [
+    "analyst",
+    "associate",
+    "operations",
+    "data",
+    "finance",
+    "risk",
+    "ai",
+    "ml",
+    "software",
+    "intern",
+    "graduate",
+    "solutions",
+    "quantitative"
+  ],
+  "disqualify_title_patterns": [
+    "\\bII\\b",
+    "\\bIII\\b",
+    "\\bIV\\b",
+    "\\bSenior\\b",
+    "\\bSr\\.?\\b",
+    "\\bLead\\b",
+    "\\bPrincipal\\b",
+    "\\bStaff\\b",
+    "\\bDirector\\b",
+    "\\bVice President\\b",
+    "\\bVP\\b",
+    "\\bExecutive Director\\b",
+    "\\bHead of\\b",
+    "\\bManager\\b(?!\\s*Intern)"
+  ],
+  "blacklisted_req_ids": [],
+  "workday_targets": [
+    {
+      "company": "Wells Fargo",
+      "layer": 1,
+      "api_url": "https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/jobs",
+      "portal_base": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs",
+      "search_text": "Hyderabad",
+      "limit": 20
+    },
+    {
+      "company": "State Street",
+      "layer": 1,
+      "api_url": "https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs",
+      "portal_base": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global",
+      "search_text": "Hyderabad",
+      "limit": 20
+    },
+    {
+      "company": "Lonza",
+      "layer": 1,
+      "api_url": "https://lonza.wd3.myworkdayjobs.com/wday/cxs/lonza/Lonza_Careers/jobs",
+      "portal_base": "https://lonza.wd3.myworkdayjobs.com/en-US/Lonza_Careers",
+      "search_text": "Hyderabad",
+      "limit": 20
+    },
+    {
+      "company": "Novartis",
+      "layer": 1,
+      "api_url": "https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs",
+      "portal_base": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers",
+      "search_text": "Hyderabad",
+      "limit": 20
+    },
+    {
+      "company": "Amgen",
+      "layer": 6,
+      "api_url": "https://amgen.wd1.myworkdayjobs.com/wday/cxs/amgen/Careers/jobs",
+      "portal_base": "https://amgen.wd1.myworkdayjobs.com/en-US/Careers",
+      "search_text": "Hyderabad",
+      "limit": 15
+    },
+    {
+      "company": "Wells Fargo Early Careers",
+      "layer": 4,
+      "api_url": "https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/jobs",
+      "portal_base": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs",
+      "search_text": "2027 Summer Internship",
+      "limit": 20
+    }
+  ],
+  "phenom_workday_targets": [
+    {
+      "company": "Franklin Templeton",
+      "layer": 1,
+      "search_url": "https://careers.franklintempleton.com/us/en/search-results?keywords=Hyderabad",
+      "portal_job_base": "https://careers.franklintempleton.com/us/en/job",
+      "workday_job_base": "https://franklintempleton.wd5.myworkdayjobs.com/Primary-External-1/job/Hyderabad-Telangana-India",
+      "location_label": "Hyderabad, India"
+    }
+  ],
+  "oracle_hcm_targets": [
+    {
+      "company": "J.P. Morgan Chase",
+      "layer": 2,
+      "api_url": "https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?finder=findReqs;siteNumber=CX_1001,selectedLocationsFacet=300000000289360,limit=100&expand=requisitionList",
+      "job_url_template": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/{id}/"
+    }
+  ],
+  "amazon_targets": [
+    {
+      "company": "Amazon India (Hyderabad)",
+      "layer": 1,
+      "api_url": "https://amazon.jobs/en/search.json?country=IND&city=Hyderabad&sort=recent",
+      "exclude_city": null
+    },
+    {
+      "company": "Amazon India (Pan-India)",
+      "layer": 2,
+      "api_url": "https://amazon.jobs/en/search.json?country=IND&category[]=business-intelligence&category[]=operations-it-support-engineering&sort=recent",
+      "exclude_city": "Hyderabad"
+    }
+  ],
+  "nextjs_targets": [
+    {
+      "company": "D. E. Shaw India",
+      "layer": 1,
+      "careers_url": "https://www.deshawindia.com/careers",
+      "location_filter": "Hyderabad"
+    }
+  ],
+  "greenhouse_targets": {
+    "layer_3_remote_india": {
+      "layer": 3,
+      "boards": ["databricks", "stripe", "cloudflare", "coinbase", "postman", "rubrik", "cred", "swiggy", "groww", "razorpay"],
+      "location_keywords": ["india", "hyderabad", "bengaluru", "bangalore", "remote"],
+      "require_year_or_quant": false
+    },
+    "layer_5_international_quant": {
+      "layer": 5,
+      "boards": ["jumptrading", "scaleai", "worldquant", "point72", "citadel", "twosigma", "janestreet", "palantir", "snowflake"],
+      "location_keywords": ["london", "singapore", "hong kong", "vancouver", "toronto", "paris", "new york", "san francisco", "chicago"],
+      "require_year_or_quant": true
+    }
+  }
+}

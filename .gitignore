@@ -1,0 +1,14 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Personal config & outputs (prevent leaking personal applied IDs or resumes)
+config.json
+output/
+*.pdf
+*.log
+*.env
